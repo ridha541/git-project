@@ -2,10 +2,14 @@
 //
 
 #include <iostream>
+using namespace
 
 int main()
 {
     std::cout << "Hello World!\n";
+	cout << "This is a sample C++ project." << endl;
+	cout << "Let's add more features to it." << endl;
+	return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
